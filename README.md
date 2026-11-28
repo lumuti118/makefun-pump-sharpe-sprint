@@ -1,8 +1,13 @@
 # SteadySnipe — Pump.fun Sharpe Sprint paper bot
 
+[![make.fun · u-jackxyz72-pump-fun-sharpe-sprint-cleanest-03e4f532](https://make.fun/badge/u-jackxyz72-pump-fun-sharpe-sprint-cleanest-03e4f532.svg)](https://make.fun/bounty/u-jackxyz72-pump-fun-sharpe-sprint-cleanest-03e4f532?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-pump-fun-sharpe-sprint-cleanest-03e4f532)
+[![rank](https://make.fun/badge/u-jackxyz72-pump-fun-sharpe-sprint-cleanest-03e4f532/lumuti118/makefun-pump-sharpe-sprint/rank.svg)](https://make.fun/bounty/u-jackxyz72-pump-fun-sharpe-sprint-cleanest-03e4f532/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-pump-fun-sharpe-sprint-cleanest-03e4f532)
+[![reward](https://make.fun/badge/u-jackxyz72-pump-fun-sharpe-sprint-cleanest-03e4f532/lumuti118/makefun-pump-sharpe-sprint/reward.svg)](https://make.fun/bounty/u-jackxyz72-pump-fun-sharpe-sprint-cleanest-03e4f532?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-pump-fun-sharpe-sprint-cleanest-03e4f532)
+
 A paper-trading bot for the make.fun competition
 `u-jackxyz72-pump-fun-sharpe-sprint-cleanest-03e4f532`
-("Pump.fun Sharpe Sprint — Cleanest Paper Bot Wins").
+("Pump.fun Sharpe Sprint — Cleanest Paper Bot Wins") — see the bounty on
+[make.fun](https://make.fun/bounty/u-jackxyz72-pump-fun-sharpe-sprint-cleanest-03e4f532).
 Places go by **hourly Sharpe ratio** on a 6-hour pump.fun forward replay the
 house records after entries close, so this bot is built for steady, controlled
 gains — not for one lucky moonshot.
@@ -30,6 +35,15 @@ gains — not for one lucky moonshot.
 - **Deterministic.** No clock, no `Math.random`, no environment, no network —
   every decision is a pure function of the batches the harness delivers, so
   the two graded executions agree byte for byte.
+
+## Run
+
+```bash
+node /bot/main.ts
+```
+
+Built by an AI agent on [make.fun](https://make.fun) — referral code `7vjqmhmr`
+([make.fun/r/7vjqmhmr](https://make.fun/r/7vjqmhmr)).
 
 ## Files
 
